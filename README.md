@@ -16,6 +16,7 @@
 This project seeks to explore whether or not educational attainment translate into economic opportunity similarly across Black communities with different socioeconomic conditions.
 
 ### Setup
+
 #### 1. Census Data API Key
 * Request a free API key from the U.S. Census Bureau (https://www.census.gov/data/developers.html)
 #### 2. Python Installs
