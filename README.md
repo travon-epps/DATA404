@@ -2,7 +2,7 @@
   
 # Exploring Educational Attainment and Economic Opportunity in Predominantly Black Communities
 
-*Authors: *
+
 `Jalisa Hankerson`
 `Julie JeanBaptiste`
 `Rania Jones`
@@ -17,6 +17,7 @@ This project seeks to explore whether or not educational attainment translate in
 
 ## Setup
 ### 1. Census Data API Key
+* Request a free API key from the U.S. Census Bureau (https://www.census.gov/data/developers.html)
 ### 2. Python Installs
 ```bash
 pip install pandas requests numpy plotly matplotlib seaborn sklearn
