@@ -6,4 +6,16 @@
 `Travon Epps`
 
 
-This project seeks to explore whether or not educational attainment translate into economic opportunity similarly across Black communities with different socioeconomic conditions.
+## This project seeks to explore whether or not educational attainment translate into economic opportunity similarly across Black communities with different socioeconomic conditions.
+
+### Setup
+1. Census Data API Key
+2. Python Installs
+   * pandas
+   * requests
+   * numpy
+   * plotly.express
+   * plotly.graph_objects
+   * matplotlib.pyplot
+   * seaborn
+   * sklearn
