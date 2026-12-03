@@ -1,1 +1,3 @@
 ## Exploring Educational Attainment and Economic Opportunity in Predominantly Black Communities
+
+This project seeks to explore whether or not educational attainment translate into economic opportunity similarly across Black communities with different socioeconomic conditions.
